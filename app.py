@@ -324,12 +324,9 @@ elif page == "Reference Library":
             {"Reference group":"Duplicate subjects","What it checks":"Repeated Study + Site + Subject combinations","Rule IDs":"CLN-005","How to use it":"Review whether repeated records are expected."},
         ])
     st.dataframe(refs, use_container_width=True, hide_index=True)
-    st.markdown("#### External reference datasets")
-    st.info("RxNorm is a medication terminology reference, mainly useful for prescription/medication fields. It is not currently connected to these regulatory and clinical validation rules, so the app does not claim to verify medication names against RxNorm.")
+    st.markdown("#### Validation scope")
+    st.info("These checks use the app's built-in regulatory and clinical validation rules, together with any allowed values configured by the user. The app does not currently connect to external reference-data or medication-terminology services, and it does not perform external reference-dataset matching.")
     st.caption("This library describes the rules currently implemented in this app; it is not an official compliance checklist or medical reference.")
-    with st.expander("When should RxNorm be used?"):
-        st.write("Use RxNorm only when a dataset contains medication-related fields and a medication-name/identifier comparison is explicitly configured. Do not use it to validate CTD modules, document versions, study IDs, or subject IDs.")
-        st.write("A future integration should record the source, version/date and matching method, and should flag unmatched terms for human review rather than automatically declaring them wrong.")
 
 if page == "Dashboard":
     st.header(f"{st.session_state.workspace} Dashboard")
