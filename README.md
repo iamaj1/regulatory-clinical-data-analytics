@@ -31,7 +31,9 @@ This repository is ready for Streamlit Community Cloud: connect the repository a
 
 ## Reference data
 
-The Reference Library documents the rules implemented by this app. RxNorm is medication terminology and is not currently integrated into this repository's regulatory/clinical validators. It should only be added as a comparator when a workflow explicitly includes medication-related fields and a verified RxNorm reference version/source. The app must not claim RxNorm checks are running unless that integration is implemented and tested.
+The Reference Library documents the built-in validation rules implemented in this app. It covers regulatory document-register checks (required fields, CTD module values, review status and dates, duplicate document identifiers, and expected-document checks) and clinical dataset checks (required study/site/subject identifiers, date formats, configured values, and duplicate subject records).
+
+The app uses these internal rules and user-configured values; it does not currently connect to external medication terminology or reference-data services. No external reference-dataset matching is performed.
 
 ## Limitations
 
